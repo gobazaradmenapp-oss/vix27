@@ -187,6 +187,32 @@
   @media (max-width:1020px){ .teams{grid-template-columns:1fr 1fr} }
   @media (max-width:560px){ .teams{grid-template-columns:1fr} }
 
+  /* ---------- Prices ---------- */
+  .price-banner{background:linear-gradient(150deg,#8a3400,#c2410c 55%,var(--orange));color:#fff;border-radius:20px;padding:26px 30px;margin-bottom:24px;box-shadow:var(--shadow)}
+  .price-banner h3{font-size:21px;font-weight:800;margin-bottom:6px}
+  .price-banner p{margin:0;color:rgba(255,255,255,.92);font-size:16px;max-width:62em}
+  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .price-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:0 4px 18px rgba(10,31,61,.05);display:flex;flex-direction:column}
+  .price-card .num{font-family:"Manrope",sans-serif;font-size:13px;font-weight:800;color:var(--orange-dark);letter-spacing:.08em;display:block;margin-bottom:12px}
+  .price-card h3{font-size:19px;font-weight:800;margin-bottom:16px}
+  .price-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
+  .price-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-top:1px dashed var(--line);font-size:15px;color:var(--muted)}
+  .price-list li:first-child{border-top:0;padding-top:2px}
+  .price-list b{font-family:"Manrope",sans-serif;font-weight:800;color:var(--ink);white-space:nowrap;font-size:15.5px}
+  .price-list .unit{font-weight:600;color:var(--muted);font-size:13px}
+  .price-card.featured{border:2px solid var(--orange);background:linear-gradient(170deg,var(--surface),var(--surface-2))}
+  .price-hero{background:linear-gradient(150deg,var(--navy-2),var(--navy-3));color:#fff;border-radius:14px;padding:18px;margin-bottom:16px}
+  .price-hero span{display:block;font-size:14.5px;color:var(--on-navy-muted);font-weight:600}
+  .price-hero b{font-family:"Manrope",sans-serif;font-size:30px;font-weight:800;line-height:1.2}
+  .price-hero b .unit{font-size:15px;color:var(--on-navy-muted);font-weight:600}
+  .price-note{margin:14px 0 0;font-size:14.5px;color:var(--muted)}
+  .price-note strong{color:var(--orange-dark)}
+  .price-conditions{margin-top:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px}
+  .price-conditions h3{font-size:18px;font-weight:800;margin-bottom:12px}
+  .price-conditions ul{margin:0;padding-left:20px;color:var(--muted);font-size:15.5px;display:grid;gap:7px}
+  @media (max-width:1020px){ .prices{grid-template-columns:1fr 1fr} }
+  @media (max-width:640px){ .prices{grid-template-columns:1fr} .price-banner{padding:22px} }
+
   /* ---------- Go Bazaar ---------- */
   .bazaar{background:linear-gradient(150deg,#8a3400,#c2410c 55%,var(--orange));color:#fff;border-radius:26px;padding:52px}
   .bazaar .sec-head{margin-bottom:34px}
@@ -271,6 +297,7 @@
     <nav class="main" aria-label="Основна навигация">
       <a href="#services" data-en="Services">Услуги</a>
       <a href="#construction" data-en="Construction">Строителство</a>
+      <a href="#prices" data-en="Prices">Цени</a>
       <a href="#go-bazaar">Go Bazaar</a>
       <a href="#process" data-en="How we work">Как работим</a>
       <a href="#company" data-en="Company">Компанията</a>
@@ -467,6 +494,108 @@
           <p data-en="Tell us the scope and location, and we will come back with availability and terms.">Кажете ни обема и локацията и ще се върнем с наличност и условия.</p>
           <a class="btn btn-primary" href="#contact" data-en="Contact us">Свържете се с нас</a>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRICES ================= -->
+  <section id="prices" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="accent-bar" aria-hidden="true"></div>
+        <h2 data-en="Prices">Цени</h2>
+        <p data-en="Indicative unit rates for subcontracted construction work, carried out by our own teams — labour only.">Ориентировъчни единични цени за строителни работи като подизпълнител, изпълнявани от собствените ни бригади — само труд.</p>
+      </div>
+
+      <div class="price-banner">
+        <h3 data-en="Preliminary prices — negotiable for large areas and quantities">Предварителни цени — за големи площи и количества се договаряме</h3>
+        <p data-en="The prices below are preliminary and indicative. For large areas and quantities they are negotiable. The final price is set after inspection of the site, the quantities and the location.">Цените по-долу са предварителни и ориентировъчни. За големи площи и количества подлежат на договаряне. Крайната цена се определя след оглед на обекта, количествата и локацията.</p>
+      </div>
+
+      <div class="prices">
+        <article class="price-card">
+          <span class="num">01</span>
+          <h3 data-en="Masonry &amp; plastering">Зидария и мазилки</h3>
+          <ul class="price-list">
+            <li><span data-en="Brick and YTONG walls">Стени от тухли и YTONG</span><b>€24–35<span class="unit">/m²</span></b></li>
+            <li><span data-en="Gypsum / cement plaster, with mesh where needed">Гипсова / циментова мазилка, с мрежа при нужда</span><b>€10–30<span class="unit">/m²</span></b></li>
+          </ul>
+        </article>
+
+        <article class="price-card">
+          <span class="num">02</span>
+          <h3 data-en="Drywall, ceilings, skim coat &amp; painting">Гипсокартон, тавани, шпакловка и боя</h3>
+          <ul class="price-list">
+            <li><span data-en="Drywall walls and linings, incl. service wall and EI120">Стени и обшивки от гипсокартон, вкл. инсталационна стена и EI120</span><b>€16–35<span class="unit">/m²</span></b></li>
+            <li><span data-en="60×60 or smooth drywall ceilings">Тавани 60×60 или гладък гипсокартон</span><b>€18–26<span class="unit">/m²</span></b></li>
+            <li><span data-en="Full skim coat, 2 coats + sanding + primer">Пълна шпакловка, 2 ръце + шлайфане + грунд</span><b>€10–12<span class="unit">/m²</span></b></li>
+            <li><span data-en="Painting, 2 coats + primer">Боядисване, 2 ръце + грунд</span><b>€6.50<span class="unit">/m²</span></b></li>
+          </ul>
+        </article>
+
+        <article class="price-card">
+          <span class="num">03</span>
+          <h3 data-en="Tiles &amp; porcelain stoneware">Плочки и гранитогрес</h3>
+          <ul class="price-list">
+            <li><span data-en="Standard tiles and wall tiling">Стандартни плочки и облицовки</span><b>€40–50<span class="unit">/m²</span></b></li>
+            <li><span data-en="Large formats">Големи формати</span><b>€45–80<span class="unit">/m²</span></b></li>
+            <li><span data-en="XXL slabs">XXL плочи</span><b>€80–100<span class="unit">/m²</span></b></li>
+            <li><span data-en="Marble">Мрамор</span><b>€50–70<span class="unit">/m²</span></b></li>
+            <li><span data-en="Waterproofing under bathroom / balcony tiles">Хидроизолация под плочки в баня / балкон</span><b>€12–22<span class="unit">/m²</span></b></li>
+            <li><span data-en="Bathroom floor / walls">Баня — под / стени</span><b>€45–55<span class="unit">/m²</span></b></li>
+            <li><span data-en="Bathroom, large format">Баня — голям формат</span><b>€55–80<span class="unit">/m²</span></b></li>
+            <li><span data-en="Bathroom labour packages">Пакети за баня — труд</span><b>€1,700–3,800</b></li>
+            <li><span data-en="Luxury bathroom packages, from">Луксозни пакети за баня, от</span><b>€3,800</b></li>
+            <li><span data-en="Kitchen floor / backsplash">Кухня — под / гръб</span><b>€42–70<span class="unit">/m²</span></b></li>
+          </ul>
+        </article>
+
+        <article class="price-card">
+          <span class="num">04</span>
+          <h3 data-en="Formwork, reinforcement &amp; concrete">Кофраж, арматура и бетон</h3>
+          <ul class="price-list">
+            <li><span data-en="Formwork erection">Монтаж на кофраж</span><b>€25–40<span class="unit">/m²</span></b></li>
+            <li><span data-en="Formwork dismantling">Демонтаж на кофраж</span><b>€8–12<span class="unit">/m²</span></b></li>
+            <li><span data-en="Pouring and compacting concrete">Полагане и уплътняване на бетон</span><b>€25–35<span class="unit">/m³</span></b></li>
+            <li><span data-en="Reinforcement steel">Арматура</span><b>€700–900<span class="unit">/t</span></b></li>
+          </ul>
+        </article>
+
+        <article class="price-card">
+          <span class="num">05</span>
+          <h3 data-en="Electrical installations">Електроинсталации</h3>
+          <ul class="price-list">
+            <li><span data-en="Cables up to 6 mm², surface / concealed">Кабели до 6 mm², открити / скрити</span><b>€1.50–4.50<span class="unit">/m</span></b></li>
+            <li><span data-en="Conduits, trunking and cable trays">Тръби, канали и кабелни скари</span><b>€2.20–13.50<span class="unit">/m</span></b></li>
+            <li><span data-en="Boxes, panels, breakers, sockets, switches and lighting">Кутии, табла, предпазители, контакти, ключове и осветление</span><b>€3.50–15<span class="unit" data-en="/pc">/бр.</span></b></li>
+          </ul>
+        </article>
+
+        <article class="price-card featured">
+          <span class="num">06</span>
+          <h3 data-en="Insulation &amp; facades">Изолации и фасади</h3>
+          <div class="price-hero">
+            <span data-en="Complete façade insulation, labour, from">Пълна фасадна изолация, труд, от</span>
+            <b>€30<span class="unit">/m²</span></b>
+          </div>
+          <ul class="price-list">
+            <li><span data-en="Installing EPS / XPS / mineral wool, separately">Монтаж на EPS / XPS / минерална вата, отделно</span><b>€12–16<span class="unit">/m²</span></b></li>
+            <li><span data-en="Mesh and base coat, separately">Мрежа и базова шпакловка, отделно</span><b>€12–16<span class="unit">/m²</span></b></li>
+            <li><span data-en="External painting, separately">Външно боядисване, отделно</span><b>€10–14<span class="unit">/m²</span></b></li>
+          </ul>
+          <p class="price-note"><strong data-en="Ordering the stages separately costs more than the complete package.">Отделните етапи поотделно излизат по-скъпо от пълния пакет.</strong></p>
+          <p class="price-note" data-en="We also erect and dismantle the scaffolding ourselves; the materials and the lift are provided by the client. Scaffolding erection and dismantling: €8–12/m² depending on height.">Монтажът и демонтажът на скелето също се извършват от нас; материалите и подемникът са от клиента. Монтаж и демонтаж на скеле: 8–12 €/м² според височината.</p>
+        </article>
+      </div>
+
+      <div class="price-conditions">
+        <h3 data-en="Conditions">Условия</h3>
+        <ul>
+          <li data-en="Labour only — building materials are provided by the client.">Само труд (labour only) — строителните материали се осигуряват от клиента.</li>
+          <li data-en="All prices are in EUR, excluding VAT.">Всички цени са в EUR, без ДДС.</li>
+          <li data-en="Plumbing, demolition and waste removal are not included unless expressly agreed.">ВиК, къртене и извозване на отпадъци не са включени, освен ако не са изрично договорени.</li>
+          <li data-en="The final price depends on inspection, quantities, location, size, height and site conditions.">Крайната цена зависи от огледа, количествата, локацията, размера, височината и условията на обекта.</li>
+        </ul>
       </div>
     </div>
   </section>
