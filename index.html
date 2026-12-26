@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="bg">
+<html lang="bg" dir="ltr">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="„ВИКС 27“ ДПК — строителни бригади, софтуерни и дигитални услуги и платформата за доставки на храна Go Bazaar. София, България. ЕИК 209035225." />
+<meta name="description" content="„ВИКС 27“ ДПК — подизпълнител със строителни бригади за груб строеж и довършителни работи. Само труд, без материали. София, България. ЕИК 209035225." />
 <link rel="canonical" href="https://vix27.tech/" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1f3d'/%3E%3Cpath d='M14 14l18 36L50 14h-9L32 33 23 14z' fill='%23ff6b1a'/%3E%3C/svg%3E" />
-<title>„ВИКС 27“ ДПК — Строителство, софтуер и Go Bazaar | vix27.tech</title>
+<title>„ВИКС 27“ ДПК — Строителни бригади, подизпълнител | vix27.tech</title>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -21,786 +21,738 @@
     { "@type": "PropertyValue", "propertyID": "EIK", "value": "209035225" },
     { "@type": "PropertyValue", "propertyID": "D-U-N-S", "value": "304880562" }
   ],
-  "brand": { "@type": "Brand", "name": "Go Bazaar" },
-  "address": { "@type": "PostalAddress", "addressLocality": "Sofia", "addressCountry": "BG" }
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Стефан Димитров № 8, вх. Б, ет. 9",
+    "addressLocality": "София",
+    "postalCode": "1700",
+    "addressCountry": "BG"
+  }
 }
 </script>
+<script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
   :root{
     color-scheme: light dark;
-    --navy:#0a1f3d; --navy-2:#07162e; --navy-3:#12315e;
-    --orange:#ff6b1a; --orange-dark:#c2410c;
-    --bg:#f5f7fb; --surface:#ffffff; --surface-2:#eef2f8;
-    --ink:#10233f; --muted:#4b5d75; --line:#dbe3ee;
-    --on-navy:#ffffff; --on-navy-muted:#b9c8de;
-    --radius:18px;
-    --shadow:0 18px 45px rgba(10,31,61,.12);
+    --navy:#0a1f3d;
+    --blue:#1d6fe0;
+    --orange:#ef5c0d;
+    --ink:#0d2039;
+    --muted:#4a5e77;
+    --glass:rgba(255,255,255,.55);
+    --glass-strong:rgba(255,255,255,.74);
+    --glass-border:rgba(255,255,255,.8);
+    --glass-line:rgba(13,32,57,.09);
+    --shadow:0 24px 50px rgba(10,31,61,.13),0 4px 14px rgba(10,31,61,.07);
+    --shadow-hover:0 32px 64px rgba(10,31,61,.18),0 6px 18px rgba(10,31,61,.09);
+    --grid-line:rgba(29,111,224,.07);
   }
   @media (prefers-color-scheme: dark){
     :root{
-      --bg:#060f1f; --surface:#0c1d36; --surface-2:#10263f;
-      --ink:#eef3fa; --muted:#a9bcd4; --line:#1e3a5c;
-      --orange-dark:#ff9a5c;
-      --shadow:0 18px 45px rgba(0,0,0,.4);
+      --ink:#edf3fc;
+      --muted:#a9bcd4;
+      --orange:#ff8a45;
+      --glass:rgba(255,255,255,.055);
+      --glass-strong:rgba(255,255,255,.09);
+      --glass-border:rgba(255,255,255,.14);
+      --glass-line:rgba(255,255,255,.1);
+      --shadow:0 24px 50px rgba(0,0,0,.42),0 4px 14px rgba(0,0,0,.3);
+      --shadow-hover:0 32px 64px rgba(0,0,0,.52),0 6px 18px rgba(0,0,0,.34);
+      --grid-line:rgba(120,175,255,.06);
     }
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
   body{
-    margin:0; background:var(--bg); color:var(--ink);
-    font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-    font-size:17px; line-height:1.6;
+    margin:0;color:var(--ink);
+    font-family:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;line-height:1.65;
+    background:
+      radial-gradient(900px 560px at 88% -6%,rgba(255,122,26,.30),transparent 62%),
+      radial-gradient(1000px 700px at -12% 22%,rgba(29,111,224,.28),transparent 62%),
+      radial-gradient(760px 560px at 72% 108%,rgba(29,111,224,.20),transparent 62%),
+      linear-gradient(160deg,#e8eff9 0%,#f4f7fc 46%,#e9eef7 100%);
+    background-attachment:fixed;
     padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    overflow-x:hidden;
   }
-  h1,h2,h3,.brand-name{font-family:"Manrope",system-ui,sans-serif;line-height:1.15;margin:0}
+  @media (prefers-color-scheme: dark){
+    body{
+      background:
+        radial-gradient(900px 560px at 88% -6%,rgba(255,110,20,.26),transparent 62%),
+        radial-gradient(1000px 700px at -12% 22%,rgba(29,111,224,.34),transparent 62%),
+        radial-gradient(760px 560px at 72% 108%,rgba(29,111,224,.24),transparent 62%),
+        linear-gradient(160deg,#081830 0%,#0a1f3d 48%,#061224 100%);
+      background-attachment:fixed;
+    }
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:
+      linear-gradient(var(--grid-line) 1px,transparent 1px),
+      linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);
+    background-size:52px 52px;
+    -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.25) 70%,transparent);
+    mask-image:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.25) 70%,transparent);
+  }
+  header,main,footer{position:relative;z-index:1}
+  h1,h2,h3,.brand-name{font-family:"Manrope","IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.16;margin:0}
   a{color:inherit}
-  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
-  :focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:6px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  :focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:8px}
+  [dir="rtl"] .hero h1,[dir="rtl"] section h2,[dir="rtl"] .group-label h3{letter-spacing:0}
+  [dir="rtl"] .group-label h3{text-transform:none;font-size:16px}
+  [dir="rtl"] .hero-panel::after{right:auto;left:-130px}
+  [dir="rtl"] .btn-glass svg{transform:scaleX(-1)}
 
-  /* ---------- Header ---------- */
-  header{
-    position:sticky;top:0;z-index:20;
-    background:color-mix(in srgb, var(--bg) 88%, transparent);
-    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--line);
+  .glass{
+    background:var(--glass);
+    -webkit-backdrop-filter:blur(18px) saturate(1.5);
+    backdrop-filter:blur(18px) saturate(1.5);
+    border:1px solid var(--glass-border);
+    box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.45);
   }
-  .header-in{display:flex;align-items:center;gap:18px;min-height:68px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;min-height:44px}
-  .brand-mark{width:42px;height:42px;border-radius:11px;background:var(--navy);display:grid;place-items:center;flex:none}
-  .brand-mark svg{width:24px;height:24px}
-  .brand-name{font-size:21px;font-weight:800;letter-spacing:.02em}
+  @media (prefers-color-scheme: dark){
+    .glass{box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.09)}
+  }
+
+  /* ---------- floating glass header ---------- */
+  header{position:sticky;top:14px;z-index:50}
+  .header-in{
+    display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+    padding:12px 18px;border-radius:20px;
+  }
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-inline-end:auto;min-height:44px}
+  .brand-mark{
+    width:44px;height:44px;border-radius:13px;flex:none;display:grid;place-items:center;
+    background:linear-gradient(140deg,#12315e,#0a1f3d 70%);
+    box-shadow:0 10px 22px rgba(10,31,61,.35),inset 0 1px 0 rgba(255,255,255,.25);
+  }
+  .brand-mark svg{width:25px;height:25px}
+  .brand-name{font-size:20px;font-weight:800;letter-spacing:.01em}
   .brand-name span{color:var(--orange)}
-  .brand-sub{display:block;font-size:12.5px;color:var(--muted);font-weight:500;letter-spacing:.04em}
-  nav.main{display:flex;gap:4px;flex-wrap:wrap}
-  nav.main a{text-decoration:none;font-weight:600;font-size:15.5px;color:var(--muted);padding:10px 12px;border-radius:10px;min-height:40px;display:inline-flex;align-items:center}
-  nav.main a:hover{color:var(--ink);background:var(--surface-2)}
-  .lang{display:flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface)}
+  .brand-sub{display:block;font-size:12.5px;color:var(--muted);font-weight:500;line-height:1.3}
+  nav.main{display:flex;gap:2px;flex-wrap:wrap}
+  nav.main a{
+    text-decoration:none;font-weight:600;font-size:15.5px;color:var(--muted);
+    padding:10px 13px;border-radius:11px;min-height:42px;display:inline-flex;align-items:center;
+    transition:color .2s,background .2s;
+  }
+  nav.main a:hover{color:var(--ink);background:var(--glass-strong)}
+  .lang{
+    display:flex;border:1px solid var(--glass-line);border-radius:999px;overflow:hidden;
+    background:var(--glass-strong);
+  }
   .lang button{
     border:0;background:transparent;color:var(--muted);font:inherit;font-weight:700;font-size:14px;
-    padding:0 16px;min-height:40px;min-width:52px;cursor:pointer;
+    padding:0 14px;min-height:42px;min-width:50px;cursor:pointer;transition:background .2s,color .2s;
   }
-  .lang button[aria-pressed="true"]{background:var(--navy);color:#fff}
-  @media (max-width:760px){ nav.main{display:none} }
+  .lang button[aria-pressed="true"]{
+    background:linear-gradient(135deg,#ff7a1a,#f04e0c);color:#fff;
+    box-shadow:0 6px 16px rgba(240,78,12,.4);
+  }
+  @media (max-width:720px){ nav.main{display:none} }
 
-  /* ---------- Hero ---------- */
-  .hero{background:linear-gradient(150deg,var(--navy-2) 0%,var(--navy) 55%,var(--navy-3) 100%);color:var(--on-navy);overflow:hidden}
-  .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:72px 22px 64px}
-  .pill{
-    display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.28);
-    border-radius:999px;padding:7px 15px;font-size:14px;font-weight:600;color:var(--on-navy-muted);
+  /* ---------- hero panel ---------- */
+  .hero{padding:44px 0 8px}
+  .hero-panel{border-radius:34px;padding:clamp(30px,5.5vw,58px);position:relative;overflow:hidden}
+  .hero-panel::after{
+    content:"";position:absolute;right:-130px;top:-130px;width:360px;height:360px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,122,26,.34),transparent 68%);pointer-events:none;
   }
-  .pill i{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:none}
-  .hero h1{font-size:clamp(34px,5.2vw,56px);font-weight:800;margin:22px 0 18px;letter-spacing:-.01em}
-  .hero h1 em{font-style:normal;color:var(--orange)}
-  .hero p.lead{font-size:19px;color:var(--on-navy-muted);margin:0 0 30px;max-width:34em}
-  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .chip{
+    display:inline-flex;align-items:center;gap:9px;position:relative;z-index:1;margin:0;
+    background:var(--glass-strong);border:1px solid var(--glass-border);border-radius:999px;
+    padding:8px 16px;font-size:14.5px;font-weight:600;color:var(--muted);
+    box-shadow:0 8px 20px rgba(10,31,61,.08);
+  }
+  .chip b{color:var(--ink);font-family:"Manrope","IBM Plex Sans Arabic",sans-serif}
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#ff7a1a,#f04e0c);flex:none}
+  .hero h1{
+    position:relative;z-index:1;
+    font-size:clamp(36px,5.8vw,60px);font-weight:800;letter-spacing:-.018em;
+    max-width:14.5em;margin:26px 0 0;
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(92deg,#ff7a1a,#f04e0c 70%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero .lead{position:relative;z-index:1;font-size:19px;color:var(--muted);margin:22px 0 34px;max-width:38em}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;position:relative;z-index:1}
   .btn{
-    display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:16px;
-    padding:13px 24px;border-radius:12px;min-height:48px;border:1.5px solid transparent;cursor:pointer;font-family:inherit;
-    transition:transform .15s ease,background .15s ease;
+    display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:16px;
+    padding:14px 26px;border-radius:15px;min-height:54px;border:1px solid transparent;
+    transition:transform .22s,box-shadow .22s,background .22s;
   }
-  .btn:active{transform:translateY(1px)}
-  .btn-primary{background:var(--orange);color:#fff}
-  .btn-primary:hover{background:#e85a0e}
-  .btn-ghost{border-color:rgba(255,255,255,.4);color:#fff;background:transparent}
-  .btn-ghost:hover{background:rgba(255,255,255,.1)}
-  .btn-navy{background:var(--navy);color:#fff}
-  .btn-navy:hover{background:var(--navy-3)}
-
-  .hero-art{position:relative}
-  .panel{
-    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
-    border-radius:22px;padding:22px;backdrop-filter:blur(6px);
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn-primary{
+    background:linear-gradient(135deg,#ff7a1a,#f04e0c);color:#fff;
+    box-shadow:0 14px 30px rgba(240,78,12,.38),inset 0 1px 0 rgba(255,255,255,.35);
   }
-  .panel-head{display:flex;align-items:center;gap:8px;margin-bottom:18px}
-  .dot{width:11px;height:11px;border-radius:50%}
-  .panel-title{margin-left:8px;font-size:13.5px;color:var(--on-navy-muted);font-weight:600;letter-spacing:.03em}
-  .code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:14px;line-height:1.75;color:#d7e4f5;white-space:pre-wrap;word-break:break-word}
-  .code .k{color:#ff9a5c}.code .s{color:#8fd6a8}.code .c{color:#7e93b3}
-  .route{margin-top:20px;border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
-  .route-label{font-size:13.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--on-navy-muted);margin-bottom:12px}
-  .chips{display:flex;gap:9px;flex-wrap:wrap}
-  .chip{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
-  .chip.hot{background:var(--orange);border-color:var(--orange);color:#fff}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 38px rgba(240,78,12,.46),inset 0 1px 0 rgba(255,255,255,.35)}
+  .btn-glass{
+    background:var(--glass-strong);border-color:var(--glass-border);color:var(--ink);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    box-shadow:0 10px 24px rgba(10,31,61,.1);
+  }
+  .btn-glass:hover{transform:translateY(-2px)}
 
-  /* ---------- Identity strip ---------- */
-  .id-strip{background:var(--surface);border-bottom:1px solid var(--line)}
-  .id-in{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
-  .id-item{padding:20px 22px;border-left:1px solid var(--line)}
-  .id-item:first-child{border-left:0;padding-left:0}
-  .id-item dt{font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
-  .id-item dd{margin:0;font-family:"Manrope",sans-serif;font-weight:800;font-size:17.5px;word-break:break-word}
-  @media (max-width:860px){
-    .hero-in{grid-template-columns:1fr;padding:52px 22px 48px;gap:38px}
-    .id-in{grid-template-columns:1fr 1fr}
-    .id-item{padding:16px 14px;border-top:1px solid var(--line)}
-    .id-item:nth-child(-n+2){border-top:0}
-    .id-item:nth-child(odd){border-left:0;padding-left:0}
+  .tiles{
+    position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+    margin:42px 0 0;padding:0;list-style:none;
+  }
+  .tile{
+    display:flex;align-items:center;gap:15px;padding:18px 20px;border-radius:20px;
+    background:var(--glass-strong);border:1px solid var(--glass-border);
+    box-shadow:0 14px 30px rgba(10,31,61,.09),inset 0 1px 0 rgba(255,255,255,.4);
+  }
+  .tile .ic{
+    width:48px;height:48px;border-radius:15px;flex:none;display:grid;place-items:center;color:#fff;
+    background:linear-gradient(140deg,#2b7de9,#1450b4);
+    box-shadow:0 10px 20px rgba(20,80,180,.35),inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .tile:nth-child(2) .ic{background:linear-gradient(140deg,#ff8a2a,#f04e0c);box-shadow:0 10px 20px rgba(240,78,12,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+  .tile:nth-child(3) .ic{background:linear-gradient(140deg,#12315e,#0a1f3d);box-shadow:0 10px 20px rgba(10,31,61,.4),inset 0 1px 0 rgba(255,255,255,.3)}
+  .tile .ic svg{width:24px;height:24px}
+  .tile b{display:block;font-family:"Manrope","IBM Plex Sans Arabic",sans-serif;font-size:16.5px;line-height:1.3}
+  .tile small{color:var(--muted);font-size:14px}
+  @media (max-width:820px){ .tiles{grid-template-columns:1fr} }
+  @media (max-width:560px){
+    .hero{padding-top:30px}
+    .hero-panel{padding:28px 22px;border-radius:28px}
+    .chip{font-size:13px;padding:7px 13px;gap:7px}
+    .chip b,.chip span{white-space:nowrap}
+    .hero h1{font-size:31px;margin-top:20px}
+    .hero .lead{font-size:17px;margin-bottom:28px}
+    .btn{padding:13px 20px;font-size:15px}
+    .tiles{margin-top:32px}
   }
 
-  /* ---------- Sections ---------- */
-  section{padding:76px 0}
-  .sec-head{max-width:44em;margin-bottom:42px}
-  .sec-head h2{font-size:clamp(27px,3.6vw,38px);font-weight:800;margin-bottom:12px}
-  .sec-head p{color:var(--muted);margin:0;font-size:17.5px}
-  .accent-bar{width:52px;height:5px;border-radius:3px;background:var(--orange);margin-bottom:20px}
+  /* ---------- sections ---------- */
+  section{padding:64px 0 8px}
+  .sec-head{margin-bottom:34px;max-width:44em}
+  section h2{font-size:clamp(27px,3.6vw,36px);font-weight:800;letter-spacing:-.012em;margin-bottom:12px}
+  section .intro{color:var(--muted);margin:0}
 
-  .divisions{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:22px}
-  .division{border-radius:var(--radius);padding:32px;color:#fff}
-  .division.soft{background:linear-gradient(145deg,var(--navy),var(--navy-3))}
-  .division.logi{background:linear-gradient(145deg,#b34700,var(--orange))}
-  .division.build{background:linear-gradient(145deg,#0f4c4c,#17706b)}
-  .division h3{font-size:24px;font-weight:800;margin:16px 0 10px}
-  .division p{margin:0;color:rgba(255,255,255,.88)}
-  .division .icon{width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.16);display:grid;place-items:center}
-  .division .icon svg{width:27px;height:27px;stroke:#fff}
-  @media (max-width:980px){ .divisions{grid-template-columns:1fr} }
-
-  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 4px 18px rgba(10,31,61,.05)}
-  .card .icon{width:48px;height:48px;border-radius:13px;background:var(--surface-2);display:grid;place-items:center;margin-bottom:17px}
-  .card .icon svg{width:25px;height:25px;stroke:var(--orange-dark)}
-  .card h3{font-size:19px;font-weight:800;margin-bottom:8px}
-  .card p{margin:0;color:var(--muted);font-size:15.5px}
-  .card .tag{display:inline-block;margin-top:16px;font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--orange-dark)}
-  @media (max-width:960px){ .services{grid-template-columns:1fr 1fr} }
-  @media (max-width:620px){ .services{grid-template-columns:1fr} section{padding:56px 0} }
-
-
-  /* ---------- Construction teams ---------- */
-  .teams{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-  .team{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:0 4px 18px rgba(10,31,61,.05)}
-  .team .num{font-family:"Manrope",sans-serif;font-size:13px;font-weight:800;color:var(--orange-dark);letter-spacing:.08em;display:block;margin-bottom:14px}
-  .team .icon{width:48px;height:48px;border-radius:13px;background:var(--surface-2);display:grid;place-items:center;margin-bottom:16px}
-  .team .icon svg{width:25px;height:25px;stroke:#17706b}
-  @media (prefers-color-scheme: dark){ .team .icon svg{stroke:#5cc8bf} }
-  .team h3{font-size:18px;font-weight:800;margin-bottom:7px}
-  .team p{margin:0;color:var(--muted);font-size:15px}
-  .team.cta{background:linear-gradient(150deg,var(--navy-2),var(--navy-3));border-color:transparent;color:#fff;display:flex;flex-direction:column;justify-content:center}
-  .team.cta h3{font-size:20px}
-  .team.cta p{color:var(--on-navy-muted);margin-bottom:18px}
-  .team.cta .btn{align-self:flex-start}
-  @media (max-width:1020px){ .teams{grid-template-columns:1fr 1fr} }
-  @media (max-width:560px){ .teams{grid-template-columns:1fr} }
-
-  /* ---------- Prices ---------- */
-  .price-banner{background:linear-gradient(150deg,#8a3400,#c2410c 55%,var(--orange));color:#fff;border-radius:20px;padding:26px 30px;margin-bottom:24px;box-shadow:var(--shadow)}
-  .price-banner h3{font-size:21px;font-weight:800;margin-bottom:6px}
-  .price-banner p{margin:0;color:rgba(255,255,255,.92);font-size:16px;max-width:62em}
-  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .price-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:0 4px 18px rgba(10,31,61,.05);display:flex;flex-direction:column}
-  .price-card .num{font-family:"Manrope",sans-serif;font-size:13px;font-weight:800;color:var(--orange-dark);letter-spacing:.08em;display:block;margin-bottom:12px}
-  .price-card h3{font-size:19px;font-weight:800;margin-bottom:16px}
-  .price-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
-  .price-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-top:1px dashed var(--line);font-size:15px;color:var(--muted)}
-  .price-list li:first-child{border-top:0;padding-top:2px}
-  .price-list b{font-family:"Manrope",sans-serif;font-weight:800;color:var(--ink);white-space:nowrap;font-size:15.5px}
-  .price-list .unit{font-weight:600;color:var(--muted);font-size:13px}
-  .price-card.featured{border:2px solid var(--orange);background:linear-gradient(170deg,var(--surface),var(--surface-2))}
-  .price-hero{background:linear-gradient(150deg,var(--navy-2),var(--navy-3));color:#fff;border-radius:14px;padding:18px;margin-bottom:16px}
-  .price-hero span{display:block;font-size:14.5px;color:var(--on-navy-muted);font-weight:600}
-  .price-hero b{font-family:"Manrope",sans-serif;font-size:30px;font-weight:800;line-height:1.2}
-  .price-hero b .unit{font-size:15px;color:var(--on-navy-muted);font-weight:600}
-  .price-note{margin:14px 0 0;font-size:14.5px;color:var(--muted)}
-  .price-note strong{color:var(--orange-dark)}
-  .price-conditions{margin-top:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px}
-  .price-conditions h3{font-size:18px;font-weight:800;margin-bottom:12px}
-  .price-conditions ul{margin:0;padding-left:20px;color:var(--muted);font-size:15.5px;display:grid;gap:7px}
-  @media (max-width:1020px){ .prices{grid-template-columns:1fr 1fr} }
-  @media (max-width:640px){ .prices{grid-template-columns:1fr} .price-banner{padding:22px} }
-
-  /* ---------- Go Bazaar ---------- */
-  .bazaar{background:linear-gradient(150deg,#8a3400,#c2410c 55%,var(--orange));color:#fff;border-radius:26px;padding:52px}
-  .bazaar .sec-head{margin-bottom:34px}
-  .bazaar .sec-head p{color:rgba(255,255,255,.88)}
-  .bazaar .accent-bar{background:#fff}
-  .bazaar-brand{font-family:"Manrope",sans-serif;font-weight:800;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#ffd9c2;margin-bottom:14px}
-  .apps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .app{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:28px 26px}
-  .app .icon{width:52px;height:52px;border-radius:15px;background:#fff;display:grid;place-items:center;margin-bottom:17px}
-  .app .icon svg{width:27px;height:27px;stroke:#c2410c}
-  .app h3{font-size:20px;font-weight:800;margin-bottom:8px}
-  .app p{margin:0;color:rgba(255,255,255,.9);font-size:15.5px}
-  .app .who{display:inline-block;margin-top:16px;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#ffd9c2}
-  @media (max-width:900px){ .apps{grid-template-columns:1fr} .bazaar{padding:36px 26px} }
-
-  /* ---------- Process ---------- */
-  .process{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
-  .step .num{
-    font-family:"Manrope",sans-serif;font-size:15px;font-weight:800;color:#fff;background:var(--navy);
-    width:38px;height:38px;border-radius:50%;display:grid;place-items:center;margin-bottom:16px;
+  .group-label{display:flex;align-items:center;gap:16px;margin:36px 0 18px}
+  .group-label:first-of-type{margin-top:0}
+  .group-label h3{
+    font-size:15px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--orange);
+    background:var(--glass-strong);border:1px solid var(--glass-border);border-radius:999px;padding:7px 16px;
+    box-shadow:0 8px 18px rgba(10,31,61,.07);
   }
-  .step:nth-child(2) .num{background:var(--orange)}
-  .step h3{font-size:19px;font-weight:800;margin-bottom:8px}
-  .step p{margin:0;color:var(--muted);font-size:15.5px}
-  @media (max-width:760px){ .steps{grid-template-columns:1fr;gap:28px} }
+  .group-label::after{content:"";flex:1;height:1px;background:var(--glass-line)}
 
-  /* ---------- Company details ---------- */
-  .company-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
-  .principles{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:16px}
-  .principles li{display:flex;gap:13px;align-items:flex-start}
-  .principles svg{width:22px;height:22px;stroke:var(--orange-dark);flex:none;margin-top:3px}
-  .principles b{display:block;font-family:"Manrope",sans-serif}
-  .principles span{color:var(--muted);font-size:15.5px}
-  .details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
-  .details h3{padding:22px 26px 0;font-size:20px;font-weight:800}
-  .details dl{margin:14px 0 0}
-  .details .row{display:grid;grid-template-columns:180px 1fr;gap:14px;padding:14px 26px;border-top:1px solid var(--line)}
+  .cards{display:grid;gap:18px;align-items:start}
+  .cards.c3{grid-template-columns:repeat(3,1fr)}
+  .cards.c4{grid-template-columns:repeat(4,1fr)}
+  .card{
+    border-radius:26px;padding:28px 26px;display:flex;flex-direction:column;
+    transition:transform .28s,box-shadow .28s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover),inset 0 1px 0 rgba(255,255,255,.45)}
+  .card .ic{
+    width:56px;height:56px;border-radius:18px;display:grid;place-items:center;color:#fff;margin-bottom:20px;
+    background:linear-gradient(140deg,#2b7de9,#1450b4);
+    box-shadow:0 12px 24px rgba(20,80,180,.34),inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .cards.c4 .card .ic{
+    background:linear-gradient(140deg,#ff8a2a,#f04e0c);
+    box-shadow:0 12px 24px rgba(240,78,12,.34),inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .card .ic svg{width:28px;height:28px}
+  .card b{display:block;font-family:"Manrope","IBM Plex Sans Arabic",sans-serif;font-size:18px;line-height:1.32;margin-bottom:8px}
+  .card > span.desc{color:var(--muted);font-size:15.5px;line-height:1.6;display:block}
+  @media (max-width:980px){ .cards.c4{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:820px){ .cards.c3{grid-template-columns:1fr} }
+  @media (max-width:560px){ .cards.c4{grid-template-columns:1fr} .card{padding:24px 22px} }
+
+  /* ---------- per-card prices, hidden until the button is tapped ---------- */
+  .price-toggle{
+    align-self:flex-start;margin-top:20px;display:inline-flex;align-items:center;gap:9px;
+    font:inherit;font-weight:700;font-size:15px;color:var(--orange);cursor:pointer;
+    background:var(--glass-strong);border:1px solid var(--glass-border);border-radius:999px;
+    padding:10px 18px;min-height:44px;
+    box-shadow:0 8px 18px rgba(10,31,61,.08),inset 0 1px 0 rgba(255,255,255,.4);
+    transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .price-toggle:hover{transform:translateY(-1px);box-shadow:0 12px 24px rgba(10,31,61,.12),inset 0 1px 0 rgba(255,255,255,.4)}
+  .price-toggle .chev{width:17px;height:17px;flex:none;transition:transform .3s}
+  .price-toggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
+  .price-panel{margin-top:18px;padding-top:6px;border-top:1px solid var(--glass-line)}
+  .price-panel[hidden]{display:none}
+  .price-list{list-style:none;margin:0;padding:0}
+  .price-list li{
+    display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+    padding:10px 0;border-bottom:1px dotted var(--glass-line);
+  }
+  .price-list li:last-child{border-bottom:0;padding-bottom:2px}
+  .price-list .what{color:var(--muted);font-size:14.5px;line-height:1.5}
+  .price-list .amt{
+    font-family:"Manrope","IBM Plex Sans Arabic",sans-serif;font-weight:800;font-size:15.5px;
+    white-space:nowrap;color:var(--ink);direction:ltr;unicode-bidi:isolate;
+  }
+  .price-list .amt small{font-size:12px;font-weight:600;color:var(--orange)}
+
+  /* ---------- price terms note ---------- */
+  .price-note{border-radius:24px;padding:24px 28px;margin-top:26px}
+  .price-note p{margin:0;color:var(--muted);font-size:15.5px}
+  .price-note p b{color:var(--ink)}
+  .price-terms{
+    margin:16px 0 0;padding:16px 0 0;border-top:1px solid var(--glass-line);
+    list-style:none;color:var(--muted);font-size:14.5px;display:grid;gap:7px;
+  }
+  @media (max-width:560px){ .price-note{padding:20px 22px} }
+
+  /* ---------- Go Bazaar strip ---------- */
+  .bazaar{
+    display:flex;align-items:center;gap:18px;border-radius:24px;padding:22px 28px;flex-wrap:wrap;
+  }
+  .bazaar .ic{
+    width:50px;height:50px;border-radius:16px;flex:none;display:grid;place-items:center;color:#fff;
+    background:linear-gradient(140deg,#12315e,#0a1f3d);
+    box-shadow:0 12px 24px rgba(10,31,61,.38),inset 0 1px 0 rgba(255,255,255,.3);
+  }
+  .bazaar .ic svg{width:25px;height:25px}
+  .bazaar p{margin:0;color:var(--muted);font-size:16.5px}
+  .bazaar b{color:var(--ink);font-family:"Manrope","IBM Plex Sans Arabic",sans-serif;font-size:18px}
+  .bazaar .soon{
+    margin-inline-start:auto;font-size:13px;font-weight:700;color:var(--orange);
+    border:1.5px solid currentColor;border-radius:999px;padding:5px 14px;white-space:nowrap;
+  }
+
+  /* ---------- company cards ---------- */
+  .company{display:grid;grid-template-columns:1fr 1.15fr;gap:18px;align-items:stretch}
+  .company .panel{border-radius:28px;padding:32px}
+  .company p{color:var(--muted);margin:0}
+  .details{margin:0}
+  .details .row{
+    display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;
+    border-bottom:1px dotted var(--glass-line);
+  }
+  .details .row:first-child{padding-top:2px}
+  .details .row:last-child{border-bottom:0;padding-bottom:2px}
   .details dt{color:var(--muted);font-size:14.5px;font-weight:600}
-  .details dd{margin:0;font-weight:700;font-family:"Manrope",sans-serif;word-break:break-word}
-  .details .note{padding:16px 26px 22px;color:var(--muted);font-size:14.5px;border-top:1px solid var(--line);background:var(--surface-2)}
-  @media (max-width:900px){ .company-grid{grid-template-columns:1fr} }
-  @media (max-width:520px){ .details .row{grid-template-columns:1fr;gap:2px} }
-
-  /* ---------- Contact ---------- */
-  .contact-panel{
-    background:linear-gradient(150deg,var(--navy-2),var(--navy-3));color:#fff;border-radius:26px;
-    padding:52px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;
+  .details dd{margin:0;font-weight:700;font-family:"Manrope","IBM Plex Sans Arabic",sans-serif;font-size:15.5px;word-break:break-word}
+  .details dd a{color:var(--orange);text-decoration:none}
+  .details dd a:hover{text-decoration:underline}
+  @media (max-width:820px){ .company{grid-template-columns:1fr} }
+  @media (max-width:520px){
+    .company .panel{padding:26px 22px}
+    .details .row{grid-template-columns:1fr;gap:1px}
   }
-  .contact-panel h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin-bottom:12px}
-  .contact-panel p{color:var(--on-navy-muted);margin:0;max-width:32em}
-  .contact-list{list-style:none;margin:0;padding:0;display:grid;gap:18px}
-  .contact-list li{display:flex;gap:14px;align-items:flex-start}
-  .contact-list svg{width:23px;height:23px;stroke:var(--orange);flex:none;margin-top:2px}
-  .contact-list small{display:block;color:var(--on-navy-muted);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-  .contact-list a,.contact-list b{font-family:"Manrope",sans-serif;font-size:18px;font-weight:800;text-decoration:none;word-break:break-all}
-  .contact-list a:hover{text-decoration:underline}
-  @media (max-width:820px){ .contact-panel{grid-template-columns:1fr;padding:36px 26px} }
 
-  /* ---------- Footer ---------- */
-  footer{background:var(--navy-2);color:var(--on-navy-muted);padding:44px 0 36px;margin-top:76px}
-  .footer-in{display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
-  .footer-brand{display:flex;align-items:center;gap:12px;color:#fff}
-  .footer-legal{font-size:14.5px;line-height:1.75;max-width:38em}
-  .footer-legal b{color:#fff}
+  /* ---------- contact panel ---------- */
+  .contact-panel{
+    border-radius:34px;padding:clamp(34px,5.5vw,58px);text-align:center;color:#fff;position:relative;overflow:hidden;
+    background:
+      radial-gradient(560px 320px at 85% -10%,rgba(255,122,26,.5),transparent 65%),
+      radial-gradient(620px 380px at 8% 115%,rgba(43,125,233,.55),transparent 65%),
+      linear-gradient(140deg,#12315e,#0a1f3d 72%);
+    border:1px solid rgba(255,255,255,.22);
+    box-shadow:0 34px 70px rgba(10,31,61,.42),inset 0 1px 0 rgba(255,255,255,.28);
+  }
+  .contact-panel h2{color:#fff}
+  .contact-panel .intro{color:#c6d6ec;margin:0 auto;max-width:34em}
+  .contact-panel .mail{
+    display:inline-block;font-family:"Manrope",sans-serif;font-weight:800;direction:ltr;
+    font-size:clamp(23px,4.6vw,38px);letter-spacing:-.01em;color:#fff;text-decoration:none;
+    word-break:break-all;margin:30px 0 32px;position:relative;z-index:1;
+  }
+  .contact-panel .mail:hover{text-decoration:underline;text-decoration-color:#ff7a1a;text-underline-offset:6px}
+  .contact-panel .cta-row{justify-content:center}
+
+  footer{padding:52px 0 44px;color:var(--muted);font-size:14.5px;text-align:center}
+  footer b{color:var(--ink)}
+
+  /* ---------- gentle reveal ---------- */
+  .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .js .reveal{opacity:1;transform:none;transition:none}
+    .card,.btn,.price-toggle,.price-toggle .chev{transition:none}
+    .card:hover,.btn:hover,.price-toggle:hover{transform:none}
+  }
 </style>
-  <meta name="google-site-verification" content="xCPNsBJwDhEkqP1IYDDyFqgqiJWK_OybZxHJpdTQuoM" />
 </head>
 <body>
 
 <header>
-  <div class="wrap header-in">
-    <a class="brand" href="#top" aria-label="VIX 27 — начало">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 64 64"><path d="M10 12l22 42L54 12H43L32 36 21 12z" fill="#ff6b1a"/></svg>
-      </span>
-      <span>
-        <span class="brand-name">VIX <span>27</span></span>
-        <span class="brand-sub">vix27.tech</span>
-      </span>
-    </a>
-    <nav class="main" aria-label="Основна навигация">
-      <a href="#services" data-en="Services">Услуги</a>
-      <a href="#construction" data-en="Construction">Строителство</a>
-      <a href="#prices" data-en="Prices">Цени</a>
-      <a href="#go-bazaar">Go Bazaar</a>
-      <a href="#process" data-en="How we work">Как работим</a>
-      <a href="#company" data-en="Company">Компанията</a>
-      <a href="#contact" data-en="Contact">Контакт</a>
-    </nav>
-    <div class="lang" role="group" aria-label="Език / Language">
-      <button type="button" id="lang-bg" aria-pressed="true">БГ</button>
-      <button type="button" id="lang-en" aria-pressed="false">EN</button>
+  <div class="wrap">
+    <div class="header-in glass">
+      <a class="brand" href="#top" aria-label="VIX 27">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M10 12l22 42L54 12H43L32 36 21 12z" fill="#ff6b1a"/></svg>
+        </span>
+        <span>
+          <span class="brand-name">VIX <span>27</span></span>
+          <span class="brand-sub">vix27.tech</span>
+        </span>
+      </a>
+      <nav class="main" aria-label="Navigation">
+        <a href="#services" data-en="Services" data-ar="الخدمات">Услуги</a>
+        <a href="#company" data-en="Company" data-ar="الشركة">Компанията</a>
+        <a href="#contact" data-en="Contact" data-ar="تواصل">Контакт</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Език / Language / اللغة">
+        <button type="button" id="lang-bg" aria-pressed="true">BG</button>
+        <button type="button" id="lang-en" aria-pressed="false">EN</button>
+        <button type="button" id="lang-ar" aria-pressed="false">AR</button>
+      </div>
     </div>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- ================= HERO ================= -->
   <div class="hero">
-    <div class="wrap hero-in">
-      <div>
-        <span class="pill"><i aria-hidden="true"></i><span data-en="„ВИКС 27“ ДПК · Sofia, Bulgaria">„ВИКС 27“ ДПК · София, България</span></span>
-        <h1><span data-en="Construction teams, software and ">Строителни бригади, софтуер и </span><em data-en="food delivery">доставки на храна</em></h1>
-        <p class="lead" data-en="VIX 27 works with its own construction teams — from formwork and masonry to finishing works — develops software and digital tools, and is developing Go Bazaar, a food delivery platform with apps for customers, drivers and restaurants.">„ВИКС 27“ работи със собствени строителни бригади — от кофража и зидарията до довършителните работи, разработва софтуер и дигитални инструменти и развива Go Bazaar, платформа за доставка на храна с приложения за клиенти, куриери и ресторанти.</p>
+    <div class="wrap">
+      <div class="hero-panel glass reveal">
+        <p class="chip"><span class="dot" aria-hidden="true"></span><b>„ВИКС 27“ ДПК</b> · <span data-en="Sofia, Bulgaria" data-ar="صوفيا، بلغاريا">София, България</span></p>
+        <h1><span data-en="Construction teams for " data-ar="فرق إنشاءات لـ">Строителни бригади за </span><em data-en="structure and finishing" data-ar="الهيكل والتشطيبات">груб строеж и довършителни работи</em></h1>
+        <p class="lead" data-en="We work as a subcontractor with our own teams — formwork, masonry, drywall, plastering and painting, tiling, electrical installations and facade insulation. Labour only: materials are supplied by the client." data-ar="نعمل كمقاول باطن بفرقنا الخاصة — قوالب وحديد وباطون، عمار، جبس بورد، معجونة ودهان، بلاط، تمديدات كهرباء وعزل واجهات. أجور عمل فقط: المواد على العميل.">Работим като подизпълнител със собствени бригади — кофраж, зидария, гипсокартон, шпакловка и боядисване, плочки, електроинсталации и фасадна изолация. Само труд: материалите са за сметка на възложителя.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="#contact" data-en="Contact us">Свържете се с нас</a>
-          <a class="btn btn-ghost" href="#construction" data-en="Our construction teams">Нашите бригади</a>
+          <a class="btn btn-primary" href="mailto:office@vix27.tech">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            office@vix27.tech
+          </a>
+          <a class="btn btn-glass" href="#services">
+            <span data-en="Services &amp; prices" data-ar="الخدمات والأسعار">Услуги и цени</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
         </div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="panel">
-          <div class="panel-head">
-            <span class="dot" style="background:#ff5f57"></span>
-            <span class="dot" style="background:#febc2e"></span>
-            <span class="dot" style="background:#28c840"></span>
-            <span class="panel-title">vix27.tech</span>
-          </div>
-          <div class="code"><span class="c">// VIX 27</span>
-<span class="k">const</span> company = {
-  name: <span class="s">"ВИКС 27"</span>,
-  focus: [<span class="s">"construction"</span>, <span class="s">"software"</span>, <span class="s">"go-bazaar"</span>],
-  base: <span class="s">"Sofia, Bulgaria"</span>
-};</div>
-          <div class="route">
-            <div class="route-label" data-en="Areas of activity">Направления</div>
-            <div class="chips">
-              <span class="chip hot" data-en="Construction">Строителство</span>
-              <span class="chip">Web</span>
-              <span class="chip">Mobile</span>
-              <span class="chip">Go Bazaar</span>
-              <span class="chip">Go Bazaar</span>
-            </div>
-          </div>
-        </div>
+        <ul class="tiles">
+          <li class="tile">
+            <span class="ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5 6-5s6 1.7 6 5"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6"/><path d="M17.5 15.3c2 .6 3.5 2.2 3.5 4.7"/></svg>
+            </span>
+            <span><b data-en="Subcontractor" data-ar="مقاول باطن">Подизпълнител</b><small data-en="Our own teams" data-ar="بفرقنا الخاصة">Със собствени бригади</small></span>
+          </li>
+          <li class="tile">
+            <span class="ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a8 8 0 0 1 6-7.7V7a2 2 0 0 1 4 0v2.3A8 8 0 0 1 20 17"/><path d="M2.5 20h19"/></svg>
+            </span>
+            <span><b data-en="Labour only" data-ar="أجور عمل فقط">Само труд</b><small data-en="No materials" data-ar="بدون مواد">Без материали</small></span>
+          </li>
+          <li class="tile">
+            <span class="ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12.6 2.6H4a1.4 1.4 0 0 0-1.4 1.4v8.6c0 .4.2.7.4 1l9 9a2 2 0 0 0 2.8 0l6.6-6.6a2 2 0 0 0 0-2.8l-9-9c-.3-.3-.6-.4-1-.4z"/><circle cx="7.5" cy="7.5" r="1.4"/></svg>
+            </span>
+            <span><b data-en="Unit rates" data-ar="أسعار بالوحدة">Цени на единица</b><small data-en="In euro" data-ar="باليورو">В евро</small></span>
+          </li>
+        </ul>
       </div>
     </div>
   </div>
 
-  <!-- ================= IDENTITY STRIP ================= -->
-  <div class="id-strip">
-    <dl class="wrap id-in">
-      <div class="id-item">
-        <dt data-en="Legal name">Търговско наименование</dt>
-        <dd>„ВИКС 27“ ДПК</dd>
-      </div>
-      <div class="id-item">
-        <dt data-en="Company ID (EIK)">ЕИК</dt>
-        <dd>209035225</dd>
-      </div>
-      <div class="id-item">
-        <dt data-en="Registered office">Седалище</dt>
-        <dd data-en="Sofia, Bulgaria">София, България</dd>
-      </div>
-      <div class="id-item">
-        <dt>D-U-N-S</dt>
-        <dd>304880562</dd>
-      </div>
-    </dl>
-  </div>
-
-  <!-- ================= SERVICES ================= -->
   <section id="services">
     <div class="wrap">
-      <div class="sec-head">
-        <div class="accent-bar" aria-hidden="true"></div>
-        <h2 data-en="What we do">Какво правим</h2>
-        <p data-en="Three areas of activity under one company: construction with our own teams, software and digital services, and food delivery through Go Bazaar.">Три направления в една компания: строителство със собствени бригади, софтуер и дигитални услуги и доставка на храна чрез Go Bazaar.</p>
+      <div class="sec-head reveal">
+        <h2 data-en="What our teams do" data-ar="ماذا تنفذ فرقنا">Какво правят бригадите ни</h2>
+        <p class="intro" data-en="Seven specialised teams covering a building from the structure to the final finish, for main contractors, developers and hotel renovations. Tap “Show prices” on any card to see that service’s prices." data-ar="سبع فرق متخصصة تغطي المبنى من الهيكل حتى التشطيب النهائي — للمقاولين الرئيسيين والمطورين وترميم الفنادق. اضغط «عرض الأسعار» في أي صندوق لرؤية أسعار تلك الخدمة.">Седем специализирани бригади, които покриват сградата от грубия строеж до финалното довършване — за главни изпълнители, инвеститори и ремонти на хотели. Натиснете „Покажи цените“ във всяка карта, за да видите цените за услугата.</p>
       </div>
 
-      <div class="divisions">
-        <article class="division build">
-          <span class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg>
+      <div class="group-label reveal"><h3 data-en="Structure" data-ar="الهيكل">Груб строеж</h3></div>
+      <div class="cards c3">
+        <article class="card glass">
+          <span class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8h18z"/><path d="M5 21v-9M9.7 21v-9M14.3 21v-9M19 21v-9M3 21h18"/></svg>
           </span>
-          <h3 data-en="Construction">Строителство</h3>
-          <p data-en="Our own teams for structural and finishing works: formwork, masonry, insulation, drywall, tiling, electrical installations and painting.">Собствени бригади за грубия строеж и довършителните работи: кофраж, зидария, изолации, гипсокартон, плочки, електроинсталации и боядисване.</p>
-        </article>
-        <article class="division soft">
-          <span class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg>
-          </span>
-          <h3 data-en="Software &amp; digital services">Софтуер и дигитални услуги</h3>
-          <p data-en="Design and development of applications and systems that help businesses work faster, more reliably and with less manual work.">Проектиране и разработка на приложения и системи, които помагат на бизнеса да работи по-бързо, по-надеждно и с по-малко ръчна работа.</p>
-        </article>
-        <article class="division logi">
-          <span class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg>
-          </span>
-          <h3 data-en="Go Bazaar — food delivery">Go Bazaar — доставка на храна</h3>
-          <p data-en="Our food delivery platform with three connected apps: one for customers, one for drivers and one for restaurants.">Нашата платформа за доставка на храна с три свързани приложения: за клиенти, за куриери и за ресторанти.</p>
-        </article>
-      </div>
-
-      <div class="services">
-        <article class="card">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
-          <h3 data-en="Web applications">Уеб приложения</h3>
-          <p data-en="Business websites, portals and internal systems — from the first concept to launch and ongoing support.">Бизнес уебсайтове, портали и вътрешни системи — от първата концепция до пускането и последващата поддръжка.</p>
-          <span class="tag" data-en="Software">Софтуер</span>
-        </article>
-        <article class="card">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
-          <h3 data-en="Mobile applications">Мобилни приложения</h3>
-          <p data-en="Mobile apps for customers and teams, connected to your existing systems and processes.">Мобилни приложения за клиенти и екипи, свързани със съществуващите ви системи и процеси.</p>
-          <span class="tag" data-en="Software">Софтуер</span>
-        </article>
-        <article class="card">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
-          <h3 data-en="APIs &amp; backend systems">API и backend системи</h3>
-          <p data-en="Databases, integrations and server-side logic that keep your products fast, secure and ready to scale.">Бази данни, интеграции и сървърна логика, които държат продуктите ви бързи, сигурни и готови за растеж.</p>
-          <span class="tag" data-en="Software">Софтуер</span>
-        </article>
-        <article class="card">
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5z"/></svg></span>
-          <h3 data-en="Process automation">Автоматизация на процеси</h3>
-          <p data-en="Digital tools that replace repetitive manual work — in the office, in the warehouse and on the road.">Дигитални инструменти, които заменят повтарящата се ръчна работа — в офиса, в склада и на пътя.</p>
-          <span class="tag" data-en="Digital services">Дигитални услуги</span>
-        </article>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ================= CONSTRUCTION ================= -->
-  <section id="construction" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="accent-bar" aria-hidden="true"></div>
-        <h2 data-en="Our construction teams">Нашите строителни бригади</h2>
-        <p data-en="Seven specialised teams that cover a building from the structure to the final finish. We take on defined scopes of work for developers, contractors and private clients.">Седем специализирани бригади, които покриват сградата от грубия строеж до финалното довършване. Поемаме конкретни обеми работа за инвеститори, изпълнители и частни клиенти.</p>
-      </div>
-      <div class="teams">
-        <article class="team">
-          <span class="num">01</span>
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="13" height="6" rx="1"/><path d="M16 6h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-7v3"/><rect x="10" y="16" width="4" height="5" rx="1"/></svg></span>
-          <h3 data-en="Painting &amp; plastering">Боядисване и шпакловка</h3>
-          <p data-en="Skim coating, smoothing and painting of walls and ceilings, ready for handover.">Шпакловка, изглаждане и боядисване на стени и тавани, готови за предаване.</p>
-        </article>
-        <article class="team">
-          <span class="num">02</span>
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M9 4v16M15 4v16"/></svg></span>
-          <h3 data-en="Drywall &amp; decorative plaster">Гипсокартон и декоративен гипс</h3>
-          <p data-en="Drywall partitions and ceilings, internal insulation and decorative plaster elements.">Преградни стени и тавани от гипсокартон, вътрешна изолация и декоративни гипсови елементи.</p>
-        </article>
-        <article class="team">
-          <span class="num">03</span>
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h9v18"/><path d="M15 8h3a2 2 0 0 1 2 2v11"/><path d="M2 21h20M8 7h3M8 11h3M8 15h3"/></svg></span>
-          <h3 data-en="External insulation &amp; facades">Външна изолация и фасади</h3>
-          <p data-en="EPS thermal insulation, facade plastering and external painting, including scaffolding.">Топлоизолация с EPS, фасадна шпакловка и външно боядисване, включително скеле.</p>
-        </article>
-        <article class="team">
-          <span class="num">04</span>
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9M20 21V9M4 9h16M4 15h16M9 21V9M15 21V9"/></svg></span>
-          <h3 data-en="Formwork, rebar &amp; concrete">Кофраж, арматура и бетон</h3>
-          <p data-en="Formwork carpentry, reinforcement and concreting for structural elements.">Кофражни работи, армировка и бетониране на конструктивни елементи.</p>
-        </article>
-        <article class="team">
-          <span class="num">05</span>
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 10h18M3 15h18M9 5v5M15 10v5M9 15v4"/></svg></span>
-          <h3 data-en="Block &amp; aerated concrete masonry">Зидария с блокове и газобетон</h3>
-          <p data-en="Masonry walls with blocks and aerated concrete (gas concrete).">Зидани стени с блокове и газобетон.</p>
-        </article>
-        <article class="team">
-          <span class="num">06</span>
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5z"/></svg></span>
-          <h3 data-en="Electrical installations">Електроинсталации</h3>
-          <p data-en="Electrical wiring and installations for residential and commercial sites.">Електрически инсталации за жилищни и търговски обекти.</p>
-        </article>
-        <article class="team">
-          <span class="num">07</span>
-          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></span>
-          <h3 data-en="Tiles &amp; ceramics">Плочки и керамика</h3>
-          <p data-en="Wall and floor tiling — faience, terracotta and ceramic finishes.">Облицовки и настилки — фаянс, теракот и керамични покрития.</p>
-        </article>
-        <article class="team cta">
-          <h3 data-en="Need a team for your site?">Трябва ви бригада за обекта?</h3>
-          <p data-en="Tell us the scope and location, and we will come back with availability and terms.">Кажете ни обема и локацията и ще се върнем с наличност и условия.</p>
-          <a class="btn btn-primary" href="#contact" data-en="Contact us">Свържете се с нас</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= PRICES ================= -->
-  <section id="prices" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="accent-bar" aria-hidden="true"></div>
-        <h2 data-en="Prices">Цени</h2>
-        <p data-en="Indicative unit rates for subcontracted construction work, carried out by our own teams — labour only.">Ориентировъчни единични цени за строителни работи като подизпълнител, изпълнявани от собствените ни бригади — само труд.</p>
-      </div>
-
-      <div class="price-banner">
-        <h3 data-en="Preliminary prices — negotiable for large areas and quantities">Предварителни цени — за големи площи и количества се договаряме</h3>
-        <p data-en="The prices below are preliminary and indicative. For large areas and quantities they are negotiable. The final price is set after inspection of the site, the quantities and the location.">Цените по-долу са предварителни и ориентировъчни. За големи площи и количества подлежат на договаряне. Крайната цена се определя след оглед на обекта, количествата и локацията.</p>
-      </div>
-
-      <div class="prices">
-        <article class="price-card">
-          <span class="num">01</span>
-          <h3 data-en="Masonry &amp; plastering">Зидария и мазилки</h3>
-          <ul class="price-list">
-            <li><span data-en="Brick and YTONG walls">Стени от тухли и YTONG</span><b>€24–35<span class="unit">/m²</span></b></li>
-            <li><span data-en="Gypsum / cement plaster, with mesh where needed">Гипсова / циментова мазилка, с мрежа при нужда</span><b>€10–30<span class="unit">/m²</span></b></li>
-          </ul>
-        </article>
-
-        <article class="price-card">
-          <span class="num">02</span>
-          <h3 data-en="Drywall, ceilings, skim coat &amp; painting">Гипсокартон, тавани, шпакловка и боя</h3>
-          <ul class="price-list">
-            <li><span data-en="Drywall walls and linings, incl. service wall and EI120">Стени и обшивки от гипсокартон, вкл. инсталационна стена и EI120</span><b>€16–35<span class="unit">/m²</span></b></li>
-            <li><span data-en="60×60 or smooth drywall ceilings">Тавани 60×60 или гладък гипсокартон</span><b>€18–26<span class="unit">/m²</span></b></li>
-            <li><span data-en="Full skim coat, 2 coats + sanding + primer">Пълна шпакловка, 2 ръце + шлайфане + грунд</span><b>€10–12<span class="unit">/m²</span></b></li>
-            <li><span data-en="Painting, 2 coats + primer">Боядисване, 2 ръце + грунд</span><b>€6.50<span class="unit">/m²</span></b></li>
-          </ul>
-        </article>
-
-        <article class="price-card">
-          <span class="num">03</span>
-          <h3 data-en="Tiles &amp; porcelain stoneware">Плочки и гранитогрес</h3>
-          <ul class="price-list">
-            <li><span data-en="Standard tiles and wall tiling">Стандартни плочки и облицовки</span><b>€40–50<span class="unit">/m²</span></b></li>
-            <li><span data-en="Large formats">Големи формати</span><b>€45–80<span class="unit">/m²</span></b></li>
-            <li><span data-en="XXL slabs">XXL плочи</span><b>€80–100<span class="unit">/m²</span></b></li>
-            <li><span data-en="Marble">Мрамор</span><b>€50–70<span class="unit">/m²</span></b></li>
-            <li><span data-en="Waterproofing under bathroom / balcony tiles">Хидроизолация под плочки в баня / балкон</span><b>€12–22<span class="unit">/m²</span></b></li>
-          </ul>
-        </article>
-
-        <article class="price-card">
-          <span class="num">04</span>
-          <h3 data-en="Formwork, reinforcement &amp; concrete">Кофраж, арматура и бетон</h3>
-          <ul class="price-list">
-            <li><span data-en="Formwork erection">Монтаж на кофраж</span><b>€25–40<span class="unit">/m²</span></b></li>
-            <li><span data-en="Formwork dismantling">Демонтаж на кофраж</span><b>€8–12<span class="unit">/m²</span></b></li>
-            <li><span data-en="Pouring and compacting concrete">Полагане и уплътняване на бетон</span><b>€25–35<span class="unit">/m³</span></b></li>
-            <li><span data-en="Reinforcement steel">Арматура</span><b>€700–900<span class="unit">/t</span></b></li>
-          </ul>
-        </article>
-
-        <article class="price-card">
-          <span class="num">05</span>
-          <h3 data-en="Electrical installations">Електроинсталации</h3>
-          <ul class="price-list">
-            <li><span data-en="Cables up to 6 mm², surface / concealed">Кабели до 6 mm², открити / скрити</span><b>€1.50–4.50<span class="unit">/m</span></b></li>
-            <li><span data-en="Conduits, trunking and cable trays">Тръби, канали и кабелни скари</span><b>€2.20–13.50<span class="unit">/m</span></b></li>
-            <li><span data-en="Boxes, panels, breakers, sockets, switches and lighting">Кутии, табла, предпазители, контакти, ключове и осветление</span><b>€3.50–15<span class="unit" data-en="/pc">/бр.</span></b></li>
-          </ul>
-        </article>
-
-        <article class="price-card featured">
-          <span class="num">06</span>
-          <h3 data-en="Insulation &amp; facades">Изолации и фасади</h3>
-          <div class="price-hero">
-            <span data-en="Complete façade insulation, labour, from">Пълна фасадна изолация, труд, от</span>
-            <b>€30<span class="unit">/m²</span></b>
+          <b data-en="Formwork, rebar &amp; concrete" data-ar="قوالب وحديد وباطون">Кофраж, арматура и бетон</b>
+          <span class="desc" data-en="Formwork carpentry, reinforcement and concreting for structural elements." data-ar="أعمال القوالب والتسليح وصب الباطون للعناصر الإنشائية.">Кофражни работи, армировка и бетониране на конструктивни елементи.</span>
+          <button type="button" class="price-toggle" aria-expanded="false" aria-controls="prices-formwork">
+            <span class="price-toggle-label">Покажи цените</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="price-panel" id="prices-formwork" hidden>
+            <ul class="price-list">
+              <li><span class="what" data-en="Formwork installation and striking (removal)" data-ar="تركيب وفك القوالب">Монтаж и демонтаж на кофраж</span><span class="amt">25–30 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="Concrete pouring and compaction" data-ar="صب الباطون ودمكه">Полагане и уплътняване на бетон</span><span class="amt">15–20 <small>€/m³</small></span></li>
+              <li><span class="what" data-en="Reinforcement steel" data-ar="حديد التسليح">Армировка</span><span class="amt">600–750 <small>€/<span data-en="t" data-ar="طن">т</span></small></span></li>
+            </ul>
           </div>
-          <ul class="price-list">
-            <li><span data-en="Installing EPS / XPS / mineral wool, separately">Монтаж на EPS / XPS / минерална вата, отделно</span><b>€12–16<span class="unit">/m²</span></b></li>
-            <li><span data-en="Mesh and base coat, separately">Мрежа и базова шпакловка, отделно</span><b>€12–16<span class="unit">/m²</span></b></li>
-            <li><span data-en="External painting, separately">Външно боядисване, отделно</span><b>€10–14<span class="unit">/m²</span></b></li>
-          </ul>
-          <p class="price-note" data-en="We also erect and dismantle the scaffolding ourselves; the materials and the lift are provided by the client. Scaffolding erection and dismantling: €8–12/m² depending on height.">Монтажът и демонтажът на скелето също се извършват от нас; материалите и подемникът са от клиента. Монтаж и демонтаж на скеле: 8–12 €/м² според височината.</p>
+        </article>
+        <article class="card glass">
+          <span class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="1"/><path d="M3 10h18M3 15h18M9 5v5M15 5v5M6 10v5M12 10v5M18 10v5M9 15v5M15 15v5"/></svg>
+          </span>
+          <b data-en="Block &amp; aerated concrete masonry" data-ar="عمار بالبلوك والغازوبيتون">Зидария с блокове и газобетон</b>
+          <span class="desc" data-en="Masonry walls with blocks and aerated concrete (YTONG)." data-ar="جدران مبنية بالبلوك والغازوبيتون (YTONG).">Зидани стени с блокове и газобетон (YTONG).</span>
+          <button type="button" class="price-toggle" aria-expanded="false" aria-controls="prices-masonry">
+            <span class="price-toggle-label">Покажи цените</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="price-panel" id="prices-masonry" hidden>
+            <ul class="price-list">
+              <li><span class="what" data-en="Brick and YTONG (aerated concrete) walls" data-ar="جدران طوب وYTONG (غازوبيتون)">Стени от тухли и YTONG (газобетон)</span><span class="amt">18–22 <small>€/m²</small></span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="card glass">
+          <span class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg>
+          </span>
+          <b data-en="External insulation &amp; facades" data-ar="عزل خارجي وواجهات">Външна изолация и фасади</b>
+          <span class="desc" data-en="EPS thermal insulation, facade plastering and external painting, including scaffolding." data-ar="عزل حراري EPS ومعجونة واجهات ودهان خارجي، بما في ذلك السقالات.">Топлоизолация с EPS, фасадна шпакловка и външно боядисване, включително скеле.</span>
+          <button type="button" class="price-toggle" aria-expanded="false" aria-controls="prices-insulation">
+            <span class="price-toggle-label">Покажи цените</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="price-panel" id="prices-insulation" hidden>
+            <ul class="price-list">
+              <li><span class="what" data-en="EPS / XPS / mineral wool installation (separate stage)" data-ar="تركيب EPS / XPS / صوف معدني (مرحلة منفصلة)">Монтаж на EPS / XPS / минерална вата (отделен етап)</span><span class="amt">12–16 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="Mesh and base coat (separate stage)" data-ar="شبك وطبقة أساسية (مرحلة منفصلة)">Мрежа и основен слой (отделен етап)</span><span class="amt">12–16 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="Exterior painting (separate stage)" data-ar="دهان خارجي (مرحلة منفصلة)">Външно боядисване (отделен етап)</span><span class="amt">10–14 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="Complete facade insulation" data-ar="عزل واجهة كامل">Цялостна фасадна изолация</span><span class="amt"><span data-en="from" data-ar="من">от</span> 30 <small>€/m²</small></span></li>
+            </ul>
+          </div>
         </article>
       </div>
 
-      <div class="price-conditions">
-        <h3 data-en="Conditions">Условия</h3>
-        <ul>
-          <li data-en="Labour only — building materials are provided by the client.">Само труд (labour only) — строителните материали се осигуряват от клиента.</li>
-          <li data-en="All prices are in EUR, excluding VAT.">Всички цени са в EUR, без ДДС.</li>
-          <li data-en="Plumbing, demolition and waste removal are not included unless expressly agreed.">ВиК, къртене и извозване на отпадъци не са включени, освен ако не са изрично договорени.</li>
-          <li data-en="The final price depends on inspection, quantities, location, size, height and site conditions.">Крайната цена зависи от огледа, количествата, локацията, размера, височината и условията на обекта.</li>
+      <div class="group-label reveal"><h3 data-en="Finishing" data-ar="التشطيبات">Довършителни работи</h3></div>
+      <div class="cards c4">
+        <article class="card glass">
+          <span class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16M12 12h9"/></svg>
+          </span>
+          <b data-en="Drywall &amp; decorative plaster" data-ar="جبس بورد وجبس ديكور">Гипсокартон и декоративен гипс</b>
+          <span class="desc" data-en="Drywall partitions and ceilings, internal insulation and decorative plaster elements." data-ar="قواطع وأسقف جبس بورد، عزل داخلي وعناصر جبس ديكورية.">Преградни стени и тавани от гипсокартон, вътрешна изолация и декоративни гипсови елементи.</span>
+          <button type="button" class="price-toggle" aria-expanded="false" aria-controls="prices-drywall">
+            <span class="price-toggle-label">Покажи цените</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="price-panel" id="prices-drywall" hidden>
+            <ul class="price-list">
+              <li><span class="what" data-en="Drywall walls and cladding, incl. service walls and EI120" data-ar="جدران وكسوة جبس بورد، بما فيها جدران التمديدات وEI120">Стени и облицовки от гипсокартон, вкл. инсталационни и EI120</span><span class="amt">16–35 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="Ceilings — 60×60 or smooth drywall" data-ar="أسقف — 60×60 أو جبس بورد أملس">Тавани — 60×60 или гладък гипсокартон</span><span class="amt">18–26 <small>€/m²</small></span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="card glass">
+          <span class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="13" height="6" rx="1.5"/><path d="M16 6h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-7.5v3"/><rect x="10" y="16" width="3" height="5" rx="1"/></svg>
+          </span>
+          <b data-en="Painting &amp; plastering" data-ar="دهان ومعجونة">Боядисване и шпакловка</b>
+          <span class="desc" data-en="Skim coating, smoothing and painting of walls and ceilings, ready for handover." data-ar="معجونة وتنعيم ودهان الجدران والأسقف، جاهزة للتسليم.">Шпакловка, изглаждане и боядисване на стени и тавани, готови за предаване.</span>
+          <button type="button" class="price-toggle" aria-expanded="false" aria-controls="prices-painting">
+            <span class="price-toggle-label">Покажи цените</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="price-panel" id="prices-painting" hidden>
+            <ul class="price-list">
+              <li><span class="what" data-en="Gypsum / cement plaster (with mesh where needed)" data-ar="لياسة جبسية / إسمنتية (مع شبك عند الحاجة)">Гипсова / циментова мазилка (с мрежа при нужда)</span><span class="amt">10–30 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="Full skim coat — two coats, sanding and primer" data-ar="معجونة كاملة — وجهان وصنفرة وأساس">Цялостна шпакловка — две ръце, шкурене и грунд</span><span class="amt">8 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="Painting — two coats and primer" data-ar="دهان — وجهان وأساس">Боядисване — две ръце и грунд</span><span class="amt">6.50 <small>€/m²</small></span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="card glass">
+          <span class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg>
+          </span>
+          <b data-en="Tiles &amp; ceramics" data-ar="بلاط وسيراميك">Плочки и керамика</b>
+          <span class="desc" data-en="Wall and floor tiling — faience, terracotta and ceramic finishes." data-ar="تبليط جدران وأرضيات — فايانس وتيراكوت وتشطيبات سيراميك.">Облицовки и настилки — фаянс, теракот и керамични покрития.</span>
+          <button type="button" class="price-toggle" aria-expanded="false" aria-controls="prices-tiles">
+            <span class="price-toggle-label">Покажи цените</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="price-panel" id="prices-tiles" hidden>
+            <ul class="price-list">
+              <li><span class="what" data-en="Standard tiles and wall tiling" data-ar="بلاط قياسي وتبليط جدران">Стандартни плочки и облицовка на стени</span><span class="amt">40–50 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="Large-format tiles" data-ar="بلاط كبير الحجم">Плочки голям формат</span><span class="amt">45–80 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="XXL slabs" data-ar="ألواح XXL">Плочи XXL</span><span class="amt">80–100 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="Marble" data-ar="رخام">Мрамор</span><span class="amt">50–70 <small>€/m²</small></span></li>
+              <li><span class="what" data-en="Waterproofing under tiles (bathroom / balcony)" data-ar="عزل مائي تحت البلاط (حمام / شرفة)">Хидроизолация под плочки (баня / балкон)</span><span class="amt">12–22 <small>€/m²</small></span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="card glass">
+          <span class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10.5h-6.5z"/></svg>
+          </span>
+          <b data-en="Electrical installations" data-ar="تمديدات كهرباء">Електроинсталации</b>
+          <span class="desc" data-en="Electrical wiring and installations for residential and commercial sites." data-ar="تمديدات كهربائية للمباني السكنية والتجارية.">Електрически инсталации за жилищни и търговски обекти.</span>
+          <button type="button" class="price-toggle" aria-expanded="false" aria-controls="prices-electrical">
+            <span class="price-toggle-label">Покажи цените</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="price-panel" id="prices-electrical" hidden>
+            <ul class="price-list">
+              <li><span class="what" data-en="Cables up to 6 mm² — surface / concealed" data-ar="كابلات حتى 6 mm² — ظاهر / مخفي">Кабели до 6 mm² — открито / скрито</span><span class="amt">1.50–4.50 <small>€/<span data-en="lin. m" data-ar="متر طولي">лин. м</span></small></span></li>
+              <li><span class="what" data-en="Conduits, trunking and cable trays" data-ar="مواسير ومجارٍ وحوامل كابلات">Тръби, канали и кабелни скари</span><span class="amt">2.20–13.50 <small>€/<span data-en="lin. m" data-ar="متر طولي">лин. м</span></small></span></li>
+              <li><span class="what" data-en="Boxes, panels, breakers, sockets, switches and lighting" data-ar="علب ولوحات وقواطع ومقابس ومفاتيح وإنارة">Кутии, табла, предпазители, контакти, ключове и осветление</span><span class="amt">3.50–15 <small>€/<span data-en="pc" data-ar="قطعة">бр.</span></small></span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="price-note glass reveal">
+        <p><b data-en="Preliminary prices — negotiable for large areas." data-ar="أسعار مبدئية — قابلة للتفاوض للمساحات الكبيرة.">Предварителни цени — с възможност за договаряне при големи площи.</b>
+        <span data-en="Priced per unit of completed work, in euro. The final price is confirmed after a site inspection, based on the quantity, location and conditions of the project." data-ar="أسعار لوحدة العمل المنجز، باليورو. السعر النهائي يُؤكَّد بعد معاينة الموقع — حسب الكمية والموقع وظروف المشروع.">Цени за единица извършена работа, в евро. Крайната цена се потвърждава след оглед на обекта — според количеството, локацията и условията на проекта.</span></p>
+        <ul class="price-terms">
+          <li data-en="Labour only — materials are supplied by the client." data-ar="أجور عمل فقط — المواد على العميل.">Само труд — материалите са за сметка на възложителя.</li>
+          <li data-en="Prices in euro, excluding VAT." data-ar="الأسعار باليورو، بدون ضريبة القيمة المضافة.">Цените са в евро, без ДДС.</li>
+          <li data-en="Plumbing, demolition and waste removal only by explicit agreement." data-ar="السباكة والتكسير ونقل الأنقاض — فقط باتفاق صريح.">ВиК, къртене и извозване на отпадъци — само при изрична договорка.</li>
         </ul>
       </div>
     </div>
   </section>
 
-  <!-- ================= GO BAZAAR ================= -->
-  <section id="go-bazaar" style="padding-top:0">
+  <section>
     <div class="wrap">
-      <div class="bazaar">
-        <div class="sec-head">
-          <div class="accent-bar" aria-hidden="true"></div>
-          <div class="bazaar-brand">Go Bazaar</div>
-          <h2 data-en="Our food delivery platform">Нашата платформа за доставка на храна</h2>
-          <p data-en="Go Bazaar connects customers, drivers and restaurants in one system — with a dedicated app for each of them.">Go Bazaar свързва клиенти, куриери и ресторанти в една система — с отделно приложение за всеки от тях.</p>
-        </div>
-        <div class="apps">
-          <article class="app">
-            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h15l-1.5 9h-12z"/><path d="M6 8 5 3H2"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg></span>
-            <h3 data-en="Customer app">Приложение за клиенти</h3>
-            <p data-en="Browse restaurants and menus, place an order and follow its delivery.">Разглеждане на ресторанти и менюта, поръчка и проследяване на доставката.</p>
-            <span class="who" data-en="For customers">За клиенти</span>
-          </article>
-          <article class="app">
-            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M5.5 17.5 9 10h4l2.5 7.5M13 10l1.5-4H17"/></svg></span>
-            <h3 data-en="Driver app">Приложение за куриери</h3>
-            <p data-en="Receive delivery tasks, navigate to the restaurant and the customer, and confirm handover.">Получаване на задачи за доставка, навигация до ресторанта и клиента и потвърждаване на предаването.</p>
-            <span class="who" data-en="For drivers">За куриери</span>
-          </article>
-          <article class="app">
-            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3"/><path d="M6 3v18M18 3c-1.7 1.2-2.5 3.4-2.5 6 0 2 .8 3 2.5 3v9"/></svg></span>
-            <h3 data-en="Restaurant app">Приложение за ресторанти</h3>
-            <p data-en="Manage the menu, receive and prepare orders, and hand them over to drivers.">Управление на менюто, приемане и приготвяне на поръчки и предаването им на куриерите.</p>
-            <span class="who" data-en="For restaurants">За ресторанти</span>
-          </article>
-        </div>
+      <div class="bazaar glass reveal">
+        <span class="ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M8.5 10.5V6a3.5 3.5 0 0 1 7 0v4.5"/></svg>
+        </span>
+        <p><b>Go Bazaar</b> — <span data-en="our food delivery platform, currently in development." data-ar="منصتنا لتوصيل الطعام، قيد التطوير حالياً.">нашата платформа за доставка на храна, в момента в разработка.</span></p>
+        <span class="soon" data-en="In development" data-ar="قيد التطوير">В разработка</span>
       </div>
     </div>
   </section>
 
-  <!-- ================= PROCESS ================= -->
-  <section id="process" class="process">
-    <div class="wrap">
-      <div class="sec-head">
-        <div class="accent-bar" aria-hidden="true"></div>
-        <h2 data-en="How we work">Как работим</h2>
-        <p data-en="A clear process from the first conversation to delivery and support.">Ясен процес от първия разговор до изпълнението и поддръжката.</p>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <span class="num" aria-hidden="true">1</span>
-          <h3 data-en="Enquiry &amp; analysis">Запитване и анализ</h3>
-          <p data-en="Tell us what you need. We review your goals, constraints and timelines before proposing anything.">Разкажете ни от какво се нуждаете. Преглеждаме целите, ограниченията и сроковете ви, преди да предложим каквото и да било.</p>
-        </div>
-        <div class="step">
-          <span class="num" aria-hidden="true">2</span>
-          <h3 data-en="Proposal &amp; plan">Предложение и план</h3>
-          <p data-en="You receive a concrete proposal with scope, steps and terms — agreed in writing before work begins.">Получавате конкретно предложение с обхват, стъпки и условия — договорени писмено, преди работата да започне.</p>
-        </div>
-        <div class="step">
-          <span class="num" aria-hidden="true">3</span>
-          <h3 data-en="Delivery &amp; support">Изпълнение и поддръжка</h3>
-          <p data-en="We deliver in agreed stages, keep you informed throughout, and stay available after launch.">Изпълняваме на договорени етапи, държим ви в течение през цялото време и оставаме на разположение и след пускането.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= COMPANY ================= -->
   <section id="company">
-    <div class="wrap company-grid">
-      <div>
-        <div class="accent-bar" aria-hidden="true"></div>
-        <h2 style="font-size:clamp(27px,3.6vw,38px);font-weight:800;margin-bottom:12px" data-en="About the company">За компанията</h2>
-        <p style="color:var(--muted);margin:0" data-en="„ВИКС 27“ ДПК is a Bulgarian company based in Sofia, active in construction, software and digital services, and food delivery through its Go Bazaar platform. This is the official website of the company.">„ВИКС 27“ ДПК е българско дружество със седалище в София, с дейност в строителството, софтуера и дигиталните услуги и доставката на храна чрез платформата Go Bazaar. Това е официалният уебсайт на дружеството.</p>
-        <ul class="principles">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.2-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>
-            <div>
-              <b data-en="Direct communication">Директна комуникация</b>
-              <span data-en="You talk to the people doing the work — no layers in between.">Говорите с хората, които вършат работата — без посредници.</span>
+    <div class="wrap">
+      <div class="company">
+        <div class="panel glass reveal">
+          <h2 data-en="About the company" data-ar="عن الشركة">За компанията</h2>
+          <p data-en="„ВИКС 27“ ДПК is a Bulgarian company based in Sofia. We take on defined scopes of construction work as a subcontractor, with our own teams, and agree scope, price and stages in writing before work begins." data-ar="„ВИКС 27“ ДПК شركة بلغارية مقرها صوفيا. ننفذ نطاقات محددة من أعمال الإنشاءات كمقاول باطن، بفرقنا الخاصة، ونتفق على النطاق والسعر والمراحل كتابةً قبل بدء العمل.">„ВИКС 27“ ДПК е българско дружество със седалище в София. Поемаме конкретни обеми строителна работа като подизпълнител, със собствени бригади, и договаряме обхват, цена и етапи писмено, преди работата да започне.</p>
+        </div>
+        <div class="panel glass reveal">
+          <dl class="details">
+            <div class="row">
+              <dt data-en="Legal name" data-ar="الاسم التجاري">Търговско наименование</dt>
+              <dd>„ВИКС 27“ ДПК</dd>
             </div>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 7.7-8 9-4.6-1.3-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
-            <div>
-              <b data-en="Security &amp; reliability">Сигурност и надеждност</b>
-              <span data-en="Careful handling of your data, systems and goods at every step.">Внимателно отношение към вашите данни, системи и стоки на всяка стъпка.</span>
+            <div class="row">
+              <dt data-en="Company ID (EIK)" data-ar="رقم الشركة (ЕИК)">ЕИК</dt>
+              <dd>209035225</dd>
             </div>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2.5 21 6.5l-4 4"/><path d="M3 12.5v-1a5 5 0 0 1 5-5h13"/><path d="m7 21.5-4-4 4-4"/><path d="M21 11.5v1a5 5 0 0 1-5 5H3"/></svg>
-            <div>
-              <b data-en="Long-term partnership">Дългосрочно партньорство</b>
-              <span data-en="We build for the long run and support what we deliver.">Изграждаме за дълъг период и поддържаме това, което доставяме.</span>
+            <div class="row">
+              <dt data-en="Registered office" data-ar="المقر والعنوان">Седалище и адрес</dt>
+              <dd data-en="8 Stefan Dimitrov St., entr. B, fl. 9, Studentski district, 1700 Sofia, Bulgaria" data-ar="شارع ستيفان ديميتروف 8، مدخل Б، طابق 9، حي ستودنتسكي، 1700 صوفيا، بلغاريا">гр. София 1700, р-н Студентски, ул. Стефан Димитров № 8, вх. Б, ет. 9</dd>
             </div>
-          </li>
-        </ul>
-      </div>
-
-      <div class="details">
-        <h3 data-en="Company details">Данни за дружеството</h3>
-        <dl>
-          <div class="row">
-            <dt data-en="Legal name">Търговско наименование</dt>
-            <dd>„ВИКС 27“ ДПК</dd>
-          </div>
-          <div class="row">
-            <dt data-en="Company ID (EIK)">ЕИК</dt>
-            <dd>209035225</dd>
-          </div>
-          <div class="row">
-            <dt data-en="Registered office">Седалище</dt>
-            <dd data-en="Sofia, Bulgaria">София, България</dd>
-          </div>
-          <div class="row">
-            <dt data-en="Website">Уебсайт</dt>
-            <dd>vix27.tech</dd>
-          </div>
-          <div class="row">
-            <dt>D-U-N-S</dt>
-            <dd>304880562</dd>
-          </div>
-          <div class="row">
-            <dt data-en="Registered in D&amp;B as">Вписано в D&amp;B като</dt>
-            <dd>VIXS 27 OOD</dd>
-          </div>
-        </dl>
-        <p class="note" data-en="In the Dun &amp; Bradstreet system the company is listed as VIXS 27 OOD due to a technical limitation regarding the Bulgarian legal form ДПК. It refers to the same company, „ВИКС 27“ ДПК, EIK 209035225.">В системата на Dun &amp; Bradstreet дружеството е вписано като VIXS 27 OOD поради техническо ограничение относно българската правна форма ДПК. Отнася се за същото дружество — „ВИКС 27“ ДПК, ЕИК 209035225.</p>
+            <div class="row">
+              <dt>D-U-N-S</dt>
+              <dd>304880562</dd>
+            </div>
+            <div class="row">
+              <dt data-en="Email" data-ar="البريد الإلكتروني">Имейл</dt>
+              <dd><a href="mailto:office@vix27.tech">office@vix27.tech</a></dd>
+            </div>
+            <div class="row">
+              <dt data-en="Website" data-ar="الموقع الإلكتروني">Уебсайт</dt>
+              <dd>vix27.tech</dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= CONTACT ================= -->
-  <section id="contact" style="padding-top:0">
+  <section id="contact">
     <div class="wrap">
-      <div class="contact-panel">
-        <div>
-          <h2 data-en="Let's talk about your project">Нека обсъдим вашия проект</h2>
-          <p data-en="Whether you need a construction team, software, or you want to join Go Bazaar as a restaurant or a driver — write to us and we will get back to you.">Независимо дали ви трябва строителна бригада или софтуер, или искате да се включите в Go Bazaar като ресторант или куриер — пишете ни и ще ви отговорим.</p>
-          <div class="cta-row" style="margin-top:26px">
-            <a class="btn btn-primary" href="mailto:office@vix27.tech" data-en="Write to us">Пишете ни</a>
-          </div>
+      <div class="contact-panel reveal">
+        <h2 data-en="Need a team for your site?" data-ar="تحتاج فريقاً لموقعك؟">Трябва ви бригада за обекта?</h2>
+        <p class="intro" data-en="Tell us the scope, quantity and location, and we will come back with availability and terms." data-ar="أخبرنا بالنطاق والكمية والموقع، وسنرد عليك بالتوفر والشروط.">Кажете ни обема, количеството и локацията и ще се върнем с наличност и условия.</p>
+        <a class="mail" href="mailto:office@vix27.tech">office@vix27.tech</a>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:office@vix27.tech">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span data-en="Write to us" data-ar="راسلنا">Пишете ни</span>
+          </a>
         </div>
-        <ul class="contact-list">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            <div>
-              <small data-en="Email">Имейл</small>
-              <a href="mailto:office@vix27.tech">office@vix27.tech</a>
-            </div>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="3"/></svg>
-            <div>
-              <small data-en="Location">Локация</small>
-              <b data-en="Sofia, Bulgaria">София, България</b>
-            </div>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
-            <div>
-              <small data-en="Website">Уебсайт</small>
-              <b>vix27.tech</b>
-            </div>
-          </li>
-        </ul>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap footer-in">
-    <div>
-      <div class="footer-brand">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 64 64" width="24" height="24"><path d="M10 12l22 42L54 12H43L32 36 21 12z" fill="#ff6b1a"/></svg>
-        </span>
-        <span class="brand-name">VIX <span style="color:var(--orange)">27</span></span>
-      </div>
-      <p class="footer-legal">
-        <b>„ВИКС 27“ ДПК</b> · <span data-en="Company ID (EIK)">ЕИК</span> 209035225 · <span data-en="Sofia, Bulgaria">София, България</span><br />
-        D-U-N-S 304880562 · VIXS 27 OOD (D&amp;B) · vix27.tech<br />
-        © <span id="year">2026</span> „ВИКС 27“ ДПК. <span data-en="All rights reserved.">Всички права запазени.</span>
-      </p>
-    </div>
+  <div class="wrap">
+    <b>„ВИКС 27“ ДПК</b> · <span data-en="Company ID (EIK)" data-ar="رقم الشركة (ЕИК)">ЕИК</span> 209035225 · <span data-en="8 Stefan Dimitrov St., entr. B, fl. 9, 1700 Sofia, Bulgaria" data-ar="شارع ستيفان ديميتروف 8، مدخل Б، طابق 9، 1700 صوفيا، بلغاريا">гр. София 1700, ул. Стефан Димитров № 8, вх. Б, ет. 9</span> · vix27.tech<br />
+    © <span id="year">2026</span> „ВИКС 27“ ДПК. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">Всички права запазени.</span>
   </div>
 </footer>
 
 <script>
 (function () {
-  var els = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
+  var els = Array.prototype.slice.call(document.querySelectorAll('[data-en], [data-ar]'));
   els.forEach(function (el) { el.dataset.bg = el.textContent; });
 
   var titles = {
-    bg: '„ВИКС 27“ ДПК — Строителство, софтуер и Go Bazaar | vix27.tech',
-    en: 'VIX 27 — Construction, Software & Go Bazaar | vix27.tech'
+    bg: '„ВИКС 27“ ДПК — Строителни бригади, подизпълнител | vix27.tech',
+    en: 'VIX 27 — Construction Teams, Subcontractor | vix27.tech',
+    ar: 'VIX 27 — فرق إنشاءات، مقاول باطن | vix27.tech'
   };
-  var btnBg = document.getElementById('lang-bg');
-  var btnEn = document.getElementById('lang-en');
+  var toggleLabels = {
+    bg: { show: 'Покажи цените', hide: 'Скрий цените' },
+    en: { show: 'Show prices', hide: 'Hide prices' },
+    ar: { show: 'عرض الأسعار', hide: 'إخفاء الأسعار' }
+  };
+  var currentLang = 'bg';
+  var buttons = {
+    bg: document.getElementById('lang-bg'),
+    en: document.getElementById('lang-en'),
+    ar: document.getElementById('lang-ar')
+  };
+  var toggles = Array.prototype.slice.call(document.querySelectorAll('.price-toggle'));
+
+  function refreshToggleLabels() {
+    toggles.forEach(function (btn) {
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.querySelector('.price-toggle-label').textContent =
+        open ? toggleLabels[currentLang].hide : toggleLabels[currentLang].show;
+    });
+  }
+
+  toggles.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if (panel) panel.hidden = open;
+      refreshToggleLabels();
+    });
+  });
 
   function setLang(lang) {
+    currentLang = lang;
     els.forEach(function (el) {
-      el.textContent = lang === 'en' ? el.getAttribute('data-en') : el.dataset.bg;
+      var text = lang === 'bg' ? el.dataset.bg : el.getAttribute('data-' + lang);
+      el.textContent = text || el.dataset.bg;
     });
     document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     document.title = titles[lang];
-    btnBg.setAttribute('aria-pressed', lang === 'bg' ? 'true' : 'false');
-    btnEn.setAttribute('aria-pressed', lang === 'en' ? 'true' : 'false');
+    Object.keys(buttons).forEach(function (key) {
+      buttons[key].setAttribute('aria-pressed', key === lang ? 'true' : 'false');
+    });
+    refreshToggleLabels();
   }
-  btnBg.addEventListener('click', function () { setLang('bg'); });
-  btnEn.addEventListener('click', function () { setLang('en'); });
+  buttons.bg.addEventListener('click', function () { setLang('bg'); });
+  buttons.en.addEventListener('click', function () { setLang('en'); });
+  buttons.ar.addEventListener('click', function () { setLang('ar'); });
+  refreshToggleLabels();
+
+  /* gentle reveal on scroll */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
 
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
